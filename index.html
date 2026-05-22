@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio. | Futuristic Personal Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Canvas Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Portfolio.</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                            <i class="fas fa-sun"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Details -->
+                <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+                    <h5 class="hero-subtitle mb-2">Hello, It's Me</h5>
+                    <h1 class="hero-title mb-1">Sohal Sohal</h1>
+                    <div class="typing-container">
+                        And I'm a <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+                    </div>
+                    <p class="text-secondary mb-4 pe-lg-5">
+                        A passionate software engineer focused on building highly polished, interactive, and responsive
+                        web applications. I turn complex problems into elegant design systems and code solutions.
+                    </p>
+                    <div class="hero-buttons mb-4">
+                        <a href="#contact" class="btn btn-neon-blue me-3">Hire Me</a>
+                        <a href="logo1.png" download="John_Doe_CV.png" class="btn btn-neon-purple">Download CV</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Right Avatar & Floating Shapes -->
+                <div class="col-lg-6 order-1 order-lg-2 hero-img-container mb-5 mb-lg-0">
+                    <div class="avatar-wrapper">
+                        <img src="profile.png" alt="John Doe profile photo" class="hero-avatar">
+                    </div>
+                    <!-- Floating Shapes -->
+                    <div class="floating-shape shape-1"><i class="fas fa-code"></i></div>
+                    <div class="floating-shape shape-2"><i class="fas fa-laptop-code"></i></div>
+                    <div class="floating-shape shape-3"><i class="fas fa-database"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section reveal">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="row align-items-center mb-5">
+                <!-- Left Image -->
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="about-img-card">
+                        <img src="about.png" alt="Developer working illustration">
+                    </div>
+                </div>
+                <!-- Right Summary -->
+                <div class="col-lg-7 ps-lg-5">
+                    <h3 class="mb-3 text-white">Creative Mind & Technical Core</h3>
+                    <p class="text-secondary mb-4">
+                        I am a full-stack engineer and designer specialized in creating custom, beautiful digital
+                        experiences. With a strong background in frontend styling and backend operations, I build
+                        websites that load rapidly, scale effectively, and retain user attention.
+                    </p>
+                    <div class="row info-list mb-4">
+                        <div class="col-sm-6 info-list-item">
+                            <span class="info-list-label">Name:</span>
+                            <span class="text-secondary">John Doe</span>
+                        </div>
+                        <div class="col-sm-6 info-list-item">
+                            <span class="info-list-label">Age:</span>
+                            <span class="text-secondary">24 Years</span>
+                        </div>
+                        <div class="col-sm-6 info-list-item">
+                            <span class="info-list-label">Email:</span>
+                            <span class="text-secondary">john.doe@email.com</span>
+                        </div>
+                        <div class="col-sm-6 info-list-item">
+                            <span class="info-list-label">From:</span>
+                            <span class="text-secondary">New York, USA</span>
+                        </div>
+                    </div>
+                    <a href="logo.png" download="John_Doe_CV.png" class="btn btn-neon-blue">Download CV</a>
+                </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="row g-4 mt-5">
+                <div class="col-6 col-md-3">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="stat-number">2+</div>
+                        <div class="text-secondary small">Years Experience</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-number">20+</div>
+                        <div class="text-secondary small">Projects Completed</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-smile-beam"></i></div>
+                        <div class="stat-number">15+</div>
+                        <div class="text-secondary small">Happy Clients</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                        <div class="stat-number">5+</div>
+                        <div class="text-secondary small">Awards Won</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section reveal">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="row">
+                <!-- Left progress bars -->
+                <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-4">
+                    <h3 class="mb-4 text-white">Technical Frameworks</h3>
+                    <p class="text-secondary mb-4">
+                        My expertise spans multiple layers of modern application construction. Here are my relative
+                        proficiencies:
+                    </p>
+
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>HTML</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-percent="95"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>CSS</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-percent="90"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Bootstrap</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-percent="85"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-percent="80"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>PHP</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-percent="75"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>MySQL</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-percent="70"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Tech Stack Grid -->
+                <div class="col-lg-6 ps-lg-4">
+                    <h3 class="mb-4 text-white">Tools & Tech Stack</h3>
+                    <p class="text-secondary mb-4">
+                        The environments, source controls, and design suites I actively leverage daily:
+                    </p>
+
+                    <div class="tool-grid">
+                        <div class="glass-card tool-card">
+                            <i class="fas fa-terminal"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>Photoshop</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fas fa-wind"></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div>
+                        <div class="glass-card tool-card">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section reveal">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h4 class="service-title">Web Development</h4>
+                        <p class="service-desc">
+                            Structuring clean, responsive, semantic HTML/JS sites built with robust architectural
+                            foundations.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fas fa-palette"></i></div>
+                        <h4 class="service-title">UI/UX Design</h4>
+                        <p class="service-desc">
+                            Creating modern glassmorphism panels, interactive wireframes, and custom visual vector
+                            artwork.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fab fa-php"></i></div>
+                        <h4 class="service-title">PHP Projects</h4>
+                        <p class="service-desc">
+                            Building fast relational API databases, secure administrative logins, and college record
+                            managers.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h4 class="service-title">App Design</h4>
+                        <p class="service-desc">
+                            Developing light and dark themes tailored precisely for small phone viewports and touch
+                            gestures.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Timeline Section -->
+    <section id="resume" class="resume-section reveal">
+        <div class="container">
+            <h2 class="section-title">My Journey</h2>
+            <div class="row">
+                <!-- Education Column -->
+                <div class="col-md-6 mb-5 mb-md-0 pe-lg-4">
+                    <h3 class="mb-4 text-white"><i class="fas fa-graduation-cap neon-text-blue me-2"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2020 - 2024</div>
+                            <h4 class="timeline-title">Bachelor of Science in Computer Science</h4>
+                            <div class="timeline-sub">Tech State University</div>
+                            <p class="timeline-desc">Graduated with honors, focusing on software architecture,
+                                algorithms, and full-stack system structures.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2018 - 2020</div>
+                            <h4 class="timeline-title">Higher Secondary Degree</h4>
+                            <div class="timeline-sub">Science & Arts Academy</div>
+                            <p class="timeline-desc">Began coding journey exploring basic Pascal, HTML, CSS markup
+                                layouts and mathematical statistics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Column -->
+                <div class="col-md-6 ps-lg-4">
+                    <h3 class="mb-4 text-white"><i class="fas fa-briefcase neon-text-purple me-2"></i> Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024 - Present</div>
+                            <h4 class="timeline-title">Junior Web Developer</h4>
+                            <div class="timeline-sub">NexaCorp Solutions</div>
+                            <p class="timeline-desc">Responsible for developing high-end interactive websites using
+                                Bootstrap 5 and PHP. Integrated database backends.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023 - 2024</div>
+                            <h4 class="timeline-title">Frontend Intern</h4>
+                            <div class="timeline-sub">Vertex Studios</div>
+                            <p class="timeline-desc">Worked alongside senior product designers styling visual mockups,
+                                CSS interfaces, and interactive dashboards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section reveal">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+
+            <!-- Filters -->
+            <div class="filter-btn-group">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web-design">Web Design</button>
+                <button class="filter-btn" data-filter="web-dev">Web Development</button>
+                <button class="filter-btn" data-filter="php-projects">PHP Projects</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="row g-4">
+                <!-- Project 1: E-Commerce Website -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="web-dev">
+                    <div class="glass-card project-card">
+                        <div class="project-img">
+                            <img src="project1.png" alt="E-Commerce Website mockup">
+                            <div class="project-overlay">
+                                <a href="#contact" class="btn btn-neon-blue">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title text-white text-center">E-Commerce Website</h4>
+                            <p class="project-desc text-center">A premium checkout platform featuring animations, search
+                                capabilities, and items grid.</p>
+                            <div class="tech-stack mb-3 text-center">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <div class="project-links d-flex align-items-center justify-content-center text-center">
+                                <a href="#" class="btn btn-neon-blue"><i class="fas fa-external-link-alt me-1"></i> Live
+                                    Demo</a>
+                                <a href="#" class="btn btn-neon-purple"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: College Management System -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="php-projects">
+                    <div class="glass-card project-card">
+                        <div class="project-img">
+                            <img src="project2.png" alt="College Management System mockup">
+                            <div class="project-overlay">
+                                <a href="#contact" class="btn btn-neon-blue">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title text-white text-center">College Management System</h4>
+                            <p class="project-desc text-center">Administrative portal for registering classes,
+                                grading profiles, and
+                                managing records.</p>
+                            <div class="tech-stack mb-3 text-center">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">Bootstrap 5</span>
+                            </div>
+                            <div class="project-links d-flex align-items-center justify-content-center text-center">
+                                <a href="#" class="btn btn-neon-blue me-2"><i class="fas fa-external-link-alt me-1"></i> Live
+                                    Demo</a>
+                                <a href="#" class="btn btn-neon-purple"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Portfolio Website -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="web-design">
+                    <div class="glass-card project-card">
+                        <div class="project-img">
+                            <img src="project3.png" alt="Portfolio Website mockup">
+                            <div class="project-overlay">
+                                <a href="#contact" class="btn btn-neon-blue">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title text-white text-center">Portfolio Website</h4>
+                            <p class="project-desc text-center">A gorgeous visual developer portal highlighting
+                                glassmorphic cards and glows.</p>
+                            <div class="tech-stack mb-3 text-center">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <div class="project-links d-flex align-items-center justify-content-center text-center">
+                                <a href="#" class="btn btn-neon-blue me-2"><i class="fas fa-external-link-alt me-1"></i>
+                                    Live Demo</a>
+                                <a href="#" class="btn btn-neon-purple"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section reveal">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="row g-4">
+                <!-- Left Contact Info Details -->
+                <div class="col-lg-4">
+                    <div class="glass-card contact-info-card text-center text-lg-start h-100">
+                        <h3 class="mb-4 text-white">Reach Out</h3>
+                        <p class="text-secondary mb-4">Feel free to drop a line, consult a project proposal, or query my
+                            services. I am highly responsive.</p>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-info-details text-start">
+                                <h5>Email</h5>
+                                <p>gamingguru8191@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-info-details text-start">
+                                <h5>Phone</h5>
+                                <p>91-7016672821</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-info-details text-start">
+                                <h5>Location</h5>
+                                <p>Ahmedabad, Gujrat, India</p>
+                            </div>
+                        </div>
+
+                        <div class="social-links text-center mt-4">
+                            <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Contact Form -->
+                <div class="col-lg-4">
+                    <div class="glass-card contact-form-card h-100">
+                        <h3 class="mb-4 text-white text-center text-lg-start">Direct Message</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="mb-3">
+                                <input type="text" id="form-name" class="form-control form-control-custom"
+                                    placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" id="form-email" class="form-control form-control-custom"
+                                    placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" id="form-subject" class="form-control form-control-custom"
+                                    placeholder="Subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea id="form-message" rows="4" class="form-control form-control-custom"
+                                    placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-neon-blue w-100 mt-2">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Right Map Card -->
+                <div class="col-lg-4">
+                    <div class="glass-card map-card">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d6882.8032032065275!2d76.79528392972917!3d30.396345705513685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1779431637149!5m2!1sen!2sin"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <a href="#home" class="footer-logo mb-3 d-inline-block">Portfolio.</a>
+            <ul class="footer-nav">
+                <li><a class="footer-nav-link" href="#home">Home</a></li>
+                <li><a class="footer-nav-link" href="#about">About</a></li>
+                <li><a class="footer-nav-link" href="#skills">Skills</a></li>
+                <li><a class="footer-nav-link" href="#services">Services</a></li>
+                <li><a class="footer-nav-link" href="#resume">Resume</a></li>
+                <li><a class="footer-nav-link" href="#projects">Projects</a></li>
+                <li><a class="footer-nav-link" href="#contact">Contact</a></li>
+            </ul>
+            <p class="text-secondary small mt-3 mb-0">&copy; 2026 John Doe. All rights reserved. Built with dark neon
+                style.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll-to-Top Floating Button -->
+    <button class="scroll-to-top" aria-label="Scroll to top of page"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Bootstrap 5 Bundle JS -->
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
